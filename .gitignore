@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS & Editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp.mp3
+.env
+.env.local
